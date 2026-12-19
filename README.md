@@ -15,7 +15,6 @@ MRHA-Net recovers candidate members from object queries, estimates regional reli
 | [train_net.py](train_net.py) | Reference training entry point for prepared detector outputs |
 | [mrha.yml](configs/mrha.yml) | Core settings for the UAV training recipe |
 
-This compact implementation starts from frozen detector outputs. Dataset preparation, detector execution, teacher training and benchmark-specific evaluation are external. No images, annotations, split lists, checkpoints or experiment logs are distributed.
 
 ## Environment
 
